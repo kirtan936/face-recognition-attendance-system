@@ -1,0 +1,220 @@
+/* styles.qss - Global StyleSheet for FaceThree Application (Clean Light Theme) */
+
+/* Global Settings */
+* {
+    font-family: "Inter", "Segoe UI", "Roboto", sans-serif;
+    font-size: 14px;
+    color: #262626;
+}
+
+/* Main Window Background */
+QMainWindow, QDialog {
+    background-color: #F4F7F6;
+}
+
+/* General Layout Widgets */
+QWidget#mainPage, QWidget#registrationPage {
+    background-color: #F4F7F6;
+}
+
+/* Sidebar Styling */
+QFrame#sidebar {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E8E8E8;
+}
+
+QLabel#sidebarTitle {
+    color: #2F54EB;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Sidebar Navigation Buttons */
+QPushButton.NavButton {
+    background-color: transparent;
+    color: #595959;
+    text-align: left;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 4px 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+QPushButton.NavButton:hover {
+    background-color: #F0F5FF;
+    color: #2F54EB;
+}
+
+QPushButton.NavButton:checked, QPushButton.NavButton.Active {
+    background-color: #E6F7FF;
+    color: #2F54EB;
+    font-weight: bold;
+}
+
+/* Primary Action Buttons */
+QPushButton.PrimaryButton {
+    background-color: #2F54EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+QPushButton.PrimaryButton:hover {
+    background-color: #1D39C4;
+}
+
+QPushButton.PrimaryButton:disabled {
+    background-color: #D9D9D9;
+    color: #8C8C8C;
+}
+
+/* Success Action Buttons */
+QPushButton.SuccessButton {
+    background-color: #52C41A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+QPushButton.SuccessButton:hover {
+    background-color: #389E0D;
+}
+
+/* Danger Action Buttons */
+QPushButton.DangerButton {
+    background-color: #FF4D4F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+QPushButton.DangerButton:hover {
+    background-color: #CF1322;
+}
+
+/* Elegant Cards */
+QFrame.Card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E8E8;
+    border-radius: 12px;
+}
+
+/* Inputs, LineEdits, ComboBoxes */
+QLineEdit, QComboBox, QDateEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #262626;
+    selection-background-color: #2F54EB;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #2F54EB;
+    background-color: #FFFFFF;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 30px;
+}
+
+/* Large Titles */
+QLabel.TitleLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #262626;
+}
+
+QLabel.SubtitleLabel {
+    font-size: 16px;
+    color: #8C8C8C;
+}
+
+/* Data Tables */
+QTableWidget {
+    background-color: transparent;
+    border: none;
+    gridline-color: transparent;
+    selection-background-color: #F0F5FF;
+    selection-color: #262626;
+    outline: 0;
+}
+
+QTableWidget::item {
+    border-bottom: 1px solid #F0F0F0;
+    padding: 5px;
+}
+
+QTableWidget::item:hover {
+    background-color: #FAFAFA;
+}
+
+QHeaderView::section {
+    background-color: #FAFAFA;
+    border: none;
+    border-bottom: 2px solid #E8E8E8;
+    padding: 10px;
+    font-weight: 600;
+    color: #595959;
+    text-align: left;
+}
+
+/* Tab Widget Styling (for Admin) */
+QTabWidget::pane {
+    border: 1px solid #E8E8E8;
+    background: #FFFFFF;
+    border-radius: 8px;
+    top: -1px;
+}
+
+QTabBar {
+    background: transparent;
+}
+
+QTabBar::tab {
+    background: transparent;
+    color: #8C8C8C;
+    padding: 10px 24px;
+    margin-right: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+}
+
+QTabBar::tab:hover {
+    color: #2F54EB;
+    background: #FAFAFA;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+QTabBar::tab:selected {
+    color: #2F54EB;
+    border-bottom: 3px solid #2F54EB;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+QProgressBar {
+    border: none;
+    background-color: #E8E8E8;
+    border-radius: 4px;
+    text-align: center;
+    color: transparent;
+}
+
+QProgressBar::chunk {
+    background-color: #2F54EB;
+    border-radius: 4px;
+}
